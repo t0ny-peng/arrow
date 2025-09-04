@@ -41,7 +41,7 @@ const BuildInfo kBuildInfo = {
     ARROW_FULL_SO_VERSION,
     ARROW_CXX_COMPILER_ID,
     ARROW_CXX_COMPILER_VERSION,
-    ARROW_CXX_COMPILER_FLAGS,
+    "", // Set this to empty to avoid compiler error
     ARROW_GIT_ID,
     ARROW_GIT_DESCRIPTION,
     ARROW_PACKAGE_KIND,
